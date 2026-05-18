@@ -1,19 +1,10 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useSnapshot } from 'valtio';
-import { motion, Variants } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { sessionState } from '../store';
 import { authState } from '../lib/auth';
 import { HelmMark } from '../components/HelmMark';
-
-const container: Variants = {
-  hidden: { opacity: 0 },
-  show: { opacity: 1, transition: { staggerChildren: 0.12, delayChildren: 0.2 } },
-};
-const item: Variants = {
-  hidden: { opacity: 0, y: 14, filter: 'blur(6px)' },
-  show: { opacity: 1, y: 0, filter: 'blur(0px)', transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] } },
-};
 
 export default function Welcome() {
   const navigate = useNavigate();
@@ -21,6 +12,17 @@ export default function Welcome() {
   const auth = useSnapshot(authState);
   const target = auth.token && auth.user ? '/dashboard' : '/login';
   const label  = auth.token && auth.user ? 'Enter dashboard' : 'Sign in';
+
+  const [isDark, setIsDark] = useState(
+    document.documentElement.getAttribute('data-theme') !== 'light'
+  );
+  useEffect(() => {
+    const obs = new MutationObserver(() => {
+      setIsDark(document.documentElement.getAttribute('data-theme') !== 'light');
+    });
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    return () => obs.disconnect();
+  }, []);
 
   const handleCta = () => {
     sessionState.hasEnteredApp = true;
@@ -36,16 +38,18 @@ export default function Welcome() {
       <div className="welcome-center">
         <HelmMark size={140} layoutId="helm-mark" />
 
-        <motion.div
-          className="welcome-wordmark"
-          variants={container}
-          initial="hidden"
-          animate="show"
-        >
-          {'HELM'.split('').map((ch, i) => (
-            <motion.span key={i} variants={item}>{ch}</motion.span>
-          ))}
-        </motion.div>
+        <motion.img
+          src={isDark ? '/logos/lockup/helm-lockup-dark.svg' : '/logos/lockup/helm-lockup-light.svg'}
+          alt="HELM"
+          initial={{ opacity: 0, y: 14, filter: 'blur(6px)' }}
+          animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+          transition={{ delay: 0.3, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          style={{
+            height: 80,
+            display: 'block',
+            margin: '0 auto 24px',
+          }}
+        />
 
         <motion.p
           className="welcome-tagline"

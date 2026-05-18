@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="22" fill="#050810"></rect>
+  <g transform="translate(0 0) scale(0.88) translate(7 7)">
+  <defs>
+    <linearGradient id="gf" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5eead4"></stop>
+      <stop offset="100%" stop-color="#fbbf24"></stop>
+    </linearGradient>
+  </defs>
+  
+  <circle cx="50" cy="50" r="30" fill="none" stroke="url(#gf)" stroke-width="4.4"></circle>
+  <g transform="rotate(0 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(45 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(90 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(135 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(180 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(225 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(270 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  <g transform="rotate(315 50 50)">
+    <polygon points="50,42 47,32.5 50,23 53,32.5" fill="url(#gf)"></polygon>
+    <rect x="48.4" y="11" width="3.2" height="6" rx="0.4" fill="url(#gf)"></rect>
+    <ellipse cx="50" cy="7.6" rx="3.3" ry="3.9" fill="url(#gf)"></ellipse>
+  </g>
+  
+  <circle cx="50" cy="50" r="6.8" fill="none" stroke="url(#gf)" stroke-width="2.6"></circle>
+  <circle cx="50" cy="50" r="2.2" fill="url(#gf)"></circle>
+  </g>
+</svg>
